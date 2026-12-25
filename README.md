@@ -1,6 +1,6 @@
 # Hi, I'm Fidelis Gekonge 👋
 
-**Founder & CEO · Full-stack developer · Kisii, Kenya** · *aka Prof. Gekonge*
+**Founder & CEO · Full-stack developer · Vihiga, Kenya** · *aka Prof. Gekonge*
 
 I build software companies and the products they run on. I lead **Espenenza** and **mofi-tech**, take on freelance web and mobile projects, and I'm open to senior or lead engineering roles where I can ship real products.
 
